@@ -68,5 +68,7 @@ curl -s localhost:8099/users/1 | python3 -m json.tool
 
 ## Links
 
+- X post: https://x.com/usifZcs/status/2133127420710473890
+- Write-up: https://dev.to/usifz/a-security-checklist-is-only-worth-what-its-checks-can-prove-123m
 - Repository: https://github.com/Gsj0/api-security-checklist
 - Tags: #QA #APISecurity #OWASP #Testing
